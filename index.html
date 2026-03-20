@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hub Project - Connected Services</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', sans-serif; background: #0f0f23; color: #e0e0e0; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+    .card { background: linear-gradient(135deg, #1a1a3e, #2d2d6b); border-radius: 16px; padding: 3rem; text-align: center; box-shadow: 0 8px 32px rgba(0,0,0,0.4); max-width: 500px; }
+    h1 { font-size: 2rem; background: linear-gradient(90deg, #00d2ff, #7b2ff7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 1rem; }
+    p { color: #aaa; line-height: 1.6; }
+    .services { display: flex; gap: 1rem; justify-content: center; margin-top: 2rem; }
+    .badge { padding: 0.5rem 1rem; border-radius: 8px; font-size: 0.85rem; font-weight: 600; }
+    .github { background: #238636; color: white; }
+    .netlify { background: #00ad9f; color: white; }
+    .flyio { background: #7b36d9; color: white; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🚀 Hub Project</h1>
+    <p>GitHub → Netlify + Fly.io<br>Push to deploy everywhere.</p>
+    <div class="services">
+      <span class="badge github">GitHub</span>
+      <span class="badge netlify">Netlify</span>
+      <span class="badge flyio">Fly.io</span>
+    </div>
+  </div>
+</body>
+</html>
